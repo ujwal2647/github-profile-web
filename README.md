@@ -1,42 +1,43 @@
 # GitHub Profile Finder
 
-A responsive web app for looking up GitHub users and exploring their public repositories. Search by username to view profile details, filter repositories, sort by latest activity, stars, or forks, and switch between light and dark themes.
+A responsive web app for looking up GitHub users and exploring their public profiles and repositories.
 
-## Live demo
+## 🚀 Live Demo
 
-After the first GitHub Pages deployment completes, the site will be available at:
+[Open GitHub Profile Finder](https://ujwal2647.github.io/github-profile-web/)
 
-**https://ujwal2647.github.io/github-profile-web/**
+## ✨ Features
 
-## Features
+- Search GitHub users by username
+- View profile information and public repositories
+- Filter repositories to find projects more easily
+- Sort repositories by latest activity, stars, or forks
+- Try suggested usernames
+- Reopen recent searches
+- Toggle between light and dark themes
+- Use the responsive layout on desktop and mobile
+- Cache results in the browser to reduce repeated API requests
 
-- Fetches public profile and repository data from the GitHub REST API
-- Filters repositories and sorts by update date, stars, or forks
-- Remembers recent searches and caches results in the browser
-- Responsive layout with light and dark themes
+## 🛠️ Technologies Used
 
-## Run locally
+- **HTML** – Page structure
+- **CSS** – Styling, responsive layout, and themes
+- **JavaScript** – Search, data fetching, filtering, and sorting
+- **GitHub REST API** – Public profile and repository data
+- **Google Fonts** – Fraunces and Inter
+- **Browser Local Storage** – Recent searches, theme preferences, and cached results
 
-Open `gpf/index.html` in a browser. The app uses the GitHub REST API, so an internet connection is required to search for profiles. Google Fonts are also loaded from the internet.
+## ⚙️ How It Works
 
-## Deploy with GitHub Pages
+1. Enter a GitHub username in the search box.
+2. The app requests public profile and repository information from the GitHub REST API.
+3. Browse the profile and repositories, then filter or sort the repository list.
+4. Recent searches and your theme preference are saved in your browser.
 
-This repository includes a GitHub Actions workflow that publishes the contents of `gpf/` to GitHub Pages whenever changes are pushed to `main`.
+No GitHub login is required to view public profiles. GitHub API rate limits may apply when many searches are made in a short period.
 
-1. Push the repository to GitHub:
+## 💻 Run Locally
 
-   ```powershell
-   git add README.md .github/workflows/pages.yml
-   git commit -m "Add README and GitHub Pages deployment"
-   git push origin main
-   ```
+You can run this project without installing any additional dependencies.
 
-2. In the GitHub repository, open **Settings → Pages** and set the build and deployment source to **GitHub Actions** if it is not already selected.
-3. Wait for the **Deploy to GitHub Pages** workflow under the **Actions** tab to finish. The live demo URL is `https://ujwal2647.github.io/github-profile-web/`.
-
-## Project files
-
-- `gpf/index.html` — page structure
-- `gpf/style.css` — responsive styles and themes
-- `gpf/script.js` — GitHub API requests and interface behavior
-- `.github/workflows/pages.yml` — GitHub Pages deployment
+**Option
