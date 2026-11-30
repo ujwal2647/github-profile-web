@@ -40,4 +40,46 @@ No GitHub login is required to view public profiles. GitHub API rate limits may 
 
 You can run this project without installing any additional dependencies.
 
-**Option
+**Option 1: Clone the repository**
+
+```bash
+git clone https://github.com/ujwal2647/github-profile-web.git
+```
+
+**Option 2: Download ZIP**
+
+1. Open the GitHub repository.
+2. Click **Code → Download ZIP**.
+3. Extract the downloaded folder.
+
+**Run the project:**
+
+1. Open the project folder.
+2. Double-click `index.html`.
+3. The application will open in your browser.
+
+An internet connection is required to fetch GitHub data and load the fonts.
+
+## 📁 Project Structure
+
+```text
+github-profile-web/
+│
+├── index.html       # Page structure
+├── style.css        # Styling, layout, and themes
+├── script.js        # Search and GitHub API functionality
+└── README.md        # Project documentation
+```
+
+## 🌐 Deployment
+
+The project is deployed using **GitHub Pages**.
+
+**Live Website:**  
+https://ujwal2647.github.io/github-profile-web/
+
+## 👨‍💻 Author
+
+**Ujwal U K**
+
+Created as a CSB215 Web Development Project.
