@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitHub Profile Finder | Ujwal U K</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shapes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <h1 class="brand">Ujwal U K<span class="dots"><b></b><b></b><b></b><b></b></span></h1>
+      <nav>
+        <span class="tag">CSB215 · Web Development Project</span>
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">◐</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">GitHub Profile Finder</p>
+      <h2>Look up any developer,<br><span class="hl">see their work</span> at a glance.</h2>
+      <form id="searchForm" class="search">
+        <input id="username" type="text" placeholder="Try a username, press / to focus" autocomplete="off" required>
+        <button type="submit">Search</button>
+      </form>
+      <div class="suggest">Quick try:
+        <button type="button" data-u="torvalds">torvalds</button>
+        <button type="button" data-u="gaearon">gaearon</button>
+        <button type="button" data-u="octocat">octocat</button>
+      </div>
+      <div id="recent" class="recent"></div>
+    </section>
+
+    <div id="status" class="status" aria-live="polite"></div>
+    <section id="profile" class="profile hidden"></section>
+
+    <section id="toolbar" class="toolbar hidden">
+      <input id="filter" type="text" placeholder="Filter repositories...">
+      <div class="sorts">
+        <button class="sort active" data-sort="updated">Latest</button>
+        <button class="sort" data-sort="stars">Most stars</button>
+        <button class="sort" data-sort="forks">Most forks</button>
+      </div>
+    </section>
+    <section id="repos" class="repos"></section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <footer class="footer">Built by Ujwal U K · Data from the GitHub REST API</footer>
+  <script src="script.js"></script>
+</body>
+</html>
